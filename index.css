@@ -1,0 +1,198 @@
+*{
+    margin: 0%;
+    padding: 0%;
+   
+}
+
+ nav{
+    width: 100%;
+    height: 60px;
+    background-color: bisque;
+    box-shadow:5px 5px 5px burlywood;
+    display: flex;
+    justify-content: space-between;
+    z-index: 9999;
+    position: fixed;
+    
+}
+nav div h1 {
+    font-size:xx-large;
+    padding: 10px 10px 10px 40px;
+    font-style: oblique;
+    font-weight: lighter;
+    color: chocolate;
+    letter-spacing: 4px;
+}
+
+.navbar{
+   
+    margin-left: 50px;
+    padding: 10px 10px 10px 50px;
+    
+}
+.navbar ul{
+    display: flex;
+   gap:50px;
+  list-style: none;
+   padding-right: 40px;
+   padding-top: 10px;
+}
+.navbar ul li{
+    font-size:large;
+    letter-spacing: 3px;
+
+
+}
+li :hover{
+    text-decoration: underline;
+    
+}
+a{
+ text-decoration: none;
+ color:firebrick
+}
+
+header{
+    padding-top: 60px;
+    position: relative;
+    overflow: hidden;
+    
+    
+   
+}
+
+header img{
+     width: 100%;
+     height: 800px;
+     opacity: 80%;
+     position: relative;
+     z-index: 1;
+}
+
+
+ .page{
+  padding-top: 100px;
+    width: 100%;
+    
+}
+
+table{
+
+    height: 1000px;
+    width: 100%;
+    border-radius: 10px;
+    border-color:brown;
+    border-style:inherit;
+    margin: 50px auto;
+    align-content: center;
+    
+}
+
+table tr td img{
+    height: 350px;
+    width: 350px;
+    padding: 50px ;
+    align-items: center;
+}
+
+
+
+
+table tr td div {
+   height: 250px;
+}
+
+hr{
+    width: 70%;
+  align-items: center;
+ margin: 20px auto;
+ border-color:burlywood;
+}
+
+tr td div h2{
+    text-align: center;
+   margin-top: 10px;
+   font-size: xx-large;
+   color:chocolate;
+   font-style:initial;
+   font-weight: inherit;
+   letter-spacing: 3px;
+}
+
+tr td div h3{
+ text-align:center;
+  padding-top: 50px;
+  color:rgb(209, 117, 52);
+  font-weight: lighter;
+  letter-spacing: 2px;
+
+}
+
+tr td div button{
+   align-content: center;
+   margin-left: 200px;
+   margin-top: 60px;
+   padding: 10px;
+   border-radius: 10px;
+   border-color: brown;
+   color: brown;
+   background-color:bisque;
+}
+ tr td div button:hover{
+   cursor: pointer;
+    opacity: 80%
+}
+
+form{
+   
+    margin-left: 190px;
+    padding: 20px;
+   
+}
+form .Contact{
+    padding-top: 30px;
+    color: chocolate;
+    letter-spacing: 2px;
+    font-weight: unset;
+
+}
+
+form input{
+    width: 800px;
+    height: 15px;
+ margin: 10px;
+ padding: 10px;
+ border-color: burlywood;
+ border-radius: 10px;
+   
+}
+textarea{
+        width: 800px;
+    height: 15px;
+ margin: 10px;
+ padding: 10px;
+ border-color: burlywood;
+ border-radius: 10px;
+ color:red;
+}
+
+div form button{
+   
+    padding: 10px;
+   border-radius: 10px;
+   border-color: brown;
+   color: brown;
+   background-color:bisque;
+   width: 100px;
+   margin-left: 14px;
+}
+div form button:hover{
+ cursor: pointer;
+  background-color:rgb(216, 147, 57);
+}
+
+
+footer{
+    text-align:center; 
+    opacity:50%;
+}
